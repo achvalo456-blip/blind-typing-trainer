@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blind Typing Trainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Blind Typing Trainer</h1>
+    <p class="tagline">Learn to type without looking at the keyboard.</p>
+
+    <section class="controls">
+      <label>Lesson
+        <select id="lesson"></select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="blind"> Blind mode (hide keyboard)
+      </label>
+      <button id="restart" type="button">New round</button>
+    </section>
+
+    <section id="text" class="text" aria-live="off"></section>
+
+    <section class="stats">
+      <div><span id="wpm">0</span><small>WPM</small></div>
+      <div><span id="acc">100</span><small>% accuracy</small></div>
+      <div><span id="errs">0</span><small>errors</small></div>
+    </section>
+
+    <section id="result" class="result" hidden></section>
+
+    <section id="keyboard" class="keyboard" aria-hidden="true"></section>
+
+    <p class="hint">Click anywhere on the page, then just start typing. The timer starts on your first key.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
